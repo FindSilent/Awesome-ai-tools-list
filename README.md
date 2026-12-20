@@ -120,6 +120,7 @@ We publish regular updates of this repo in the [iSEOAI Newsletter](https://iseoa
 - [Netus](https://netus.ai/?utm_source=iseoai.com) - [reviews](https://iseoai.com/netus/) - Trolly.ai can help you in creating professional SEO articles, 2x faster. This tool crafts content that search engines love, propelling you up the rankings.
 - [DeepL Write](https://www.deepl.com/?utm_source=iseoai.com) - [reviews](https://iseoai.com/deepl/) - AI writing tool that improves written communication.
 - [GPTLocalhost](https://gptlocalhost.com/?utm_source=iseoai.com) - [reviews](https://iseoai.com/gptlocalhost/) - A local Word Add-in for you to use local LLM servers in Microsoft Word. Alternative to "Copilot in Word" and completely local.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 
 ### ChatGPT extensions
