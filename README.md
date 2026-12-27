@@ -395,6 +395,7 @@ We publish regular updates of this repo in the [iSEOAI Newsletter](https://iseoa
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
+- [LobbyClip](https://www.lobbyclip.com/) - Creates short Hotel Lobby-style duo videos from two uploaded photos of friends, couples or pets.
 
 
 ### Animation
