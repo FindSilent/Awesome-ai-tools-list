@@ -295,6 +295,7 @@ We publish regular updates of this repo in the [iSEOAI Newsletter](https://iseoa
 - [Runcell](https://runcell.dev) - AI Agent Extension for Jupyter Lab, Agent that can code, execute, analysis cell result, etc in Jupyter.
 - [Manifest](https://github.com/mnfst/manifest) - An alternative to Supabase for AI Code editors and Vibe Coding tools
 - [DataPup](https://github.com/DataPupOrg/DataPup) - Database client with AI-powered query assistance to generate context based queries. 
+- [DSH Explore](https://dshapp.ai/plugin) - A DeepSeek Harness plugin for finding interactive examples and drafting attributed coding prompts from supported projects.
 
 
 ## Image
